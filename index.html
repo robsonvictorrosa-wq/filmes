@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,560;1,9..144,560&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=202612180950">
+  <link rel="stylesheet" href="styles.css?v=202612181145">
 </head>
 <body>
   <div class="pagina">
@@ -27,6 +27,12 @@
         </div>
       </dl>
       <p class="regra">Dentro da mesma nota, a ordem é a que você escolheu.</p>
+      <div class="acoes-editor" id="acoes-editor" aria-label="Edição do diário">
+        <button type="button" class="btn-acao principal" id="btn-novo">+ Novo filme</button>
+        <button type="button" class="btn-acao" id="btn-editar" aria-pressed="false">Editar filmes</button>
+        <button type="button" class="btn-acao btn-github" id="btn-github"><span class="ponto" aria-hidden="true"></span><span id="github-rotulo">Conectar GitHub</span></button>
+      </div>
+      <p class="aviso-local" id="aviso-local" role="status" hidden></p>
     </header>
 
     <nav class="abas" role="tablist" aria-label="Seções do diário" id="abas">
@@ -40,7 +46,7 @@
     <main id="conteudo" role="tabpanel" tabindex="0" aria-labelledby="tab-geral"></main>
 
     <footer class="rodape">
-      Manda a data, a nota e a opinião que o próximo filme entra aqui.
+      Dá para adicionar filmes direto aqui no site ou mandar a data, a nota e a opinião pelo chat.
     </footer>
   </div>
 
@@ -48,7 +54,7 @@
     <p class="pagina">Este diário precisa de JavaScript só para montar a lista. Os dados estão em films.js.</p>
   </noscript>
 
-  <script src="films.js?v=202612180950"></script>
+  <script src="films.js?v=202612181145"></script>
   <script>
     (function () {
       var MESES = [
@@ -57,6 +63,7 @@
       ];
 
       var main = document.getElementById("conteudo");
+      var vistaAtual = "geral";
       var abas = document.getElementById("abas");
 
       function fmtNota(n) {
@@ -120,6 +127,7 @@
       function filmeEl(f, opts) {
         var art = document.createElement("article");
         art.className = "filme" + (opts.diario ? " diario" : "");
+        art._filme = f;
 
         if (opts.diario) {
           var quando = document.createElement("time");
@@ -272,6 +280,7 @@
       }
 
       function render(view) {
+        vistaAtual = view;
         var tabs = abas.querySelectorAll('[role="tab"]');
         for (var t = 0; t < tabs.length; t++) {
           var on = tabs[t].getAttribute("data-view") === view;
@@ -358,9 +367,24 @@
         render(next.getAttribute("data-view"));
       });
 
+      window.DIARIO = {
+        filmes: function () { return FILMES; },
+        vista: function () { return vistaAtual; },
+        atualizar: function (lista) {
+          if (Array.isArray(lista)) {
+            FILMES.length = 0;
+            for (var i = 0; i < lista.length; i++) FILMES.push(lista[i]);
+          }
+          preencherCabecalho();
+          render(vistaAtual);
+        }
+      };
+
       preencherCabecalho();
       render("geral");
     })();
   </script>
+
+  <script src="editor.js?v=202612181145"></script>
 </body>
 </html>
