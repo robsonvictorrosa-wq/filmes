@@ -478,5 +478,94 @@ const FILMES = [
     "opiniao": "O filme focado no Jena sem controle, sem muitas explicações, Scott simplesmente morrer ali do nada, dps mata o Professor, aí ela decide ficar do lado do Magneto, nada fez muito sentido, salvo pelas atuações do Magneto e Wolverine.",
     "sinopse": "Uma empresa anuncia uma cura capaz de tirar os poderes dos mutantes, e Magneto reúne um exército para destruí-la. Ao mesmo tempo, Jean Grey volta à vida como a Fênix, com um poder que ela não consegue controlar, e os X-Men ficam divididos entre os dois conflitos.",
     "poster": "posters/x-men-o-confronto-final.jpg"
+  },  {
+    "titulo": "X-Men: Primeira Classe",
+    "ano": 2011,
+    "nota": 10,
+    "data": "2026-11-01",
+    "genero": "Outros",
+    "opiniao": "",
+    "sinopse": "Em 1962, em plena Guerra Fria, o jovem telepata Charles Xavier e Erik Lehnsherr se unem para recrutar outros mutantes e enfrentar Sebastian Shaw, que quer provocar uma guerra nuclear. No meio dessa luta, a amizade dos dois se rompe e começa a rivalidade que os tornaria o Professor X e o Magneto.",
+    "poster": "posters/x-men-primeira-classe.jpg"
+  },
+  {
+    "titulo": "X-Men: Dias de um Futuro Esquecido",
+    "ano": 2014,
+    "nota": 10,
+    "data": "2026-11-07",
+    "genero": "Outros",
+    "opiniao": "",
+    "sinopse": "Num futuro dominado pelos robôs Sentinelas, que quase exterminaram mutantes e humanos, Wolverine tem a mente enviada de volta a 1973 para impedir que Mística assassine o cientista Bolívar Trask. Para isso, ele precisa reunir o jovem Charles Xavier e tirar Magneto da prisão.",
+    "poster": "posters/x-men-dias-de-um-futuro-esquecido.jpg"
+  },
+  {
+    "titulo": "X-Men: Apocalipse",
+    "ano": 2016,
+    "nota": 7,
+    "data": "2026-11-14",
+    "genero": "Outros",
+    "opiniao": "",
+    "sinopse": "Em 1983, Apocalipse, o primeiro e mais poderoso dos mutantes, desperta depois de milhares de anos e decide purificar o mundo, reunindo novos Cavaleiros para ajudá-lo. Os jovens mutantes da escola de Xavier precisam se unir para enfrentá-lo e impedir a destruição da humanidade.",
+    "poster": "posters/x-men-apocalipse.jpg"
+  },
+  {
+    "titulo": "Deadpool",
+    "ano": 2016,
+    "nota": 10,
+    "data": "2026-11-21",
+    "genero": "Outros",
+    "opiniao": "",
+    "sinopse": "Wade Wilson, um mercenário de boca suja, descobre que tem câncer terminal e aceita um tratamento experimental que desperta seus poderes mutantes, mas o deixa desfigurado. Escondido atrás da máscara de Deadpool, ele sai em busca de vingança contra Francis, o homem responsável por tudo, enquanto tenta reencontrar sua namorada Vanessa.",
+    "poster": "posters/deadpool.jpg"
+  },
+  {
+    "titulo": "Deadpool 2",
+    "ano": 2018,
+    "nota": 10,
+    "data": "2026-11-28",
+    "genero": "Outros",
+    "opiniao": "",
+    "sinopse": "Depois de uma perda devastadora, Deadpool decide proteger Russell, um jovem mutante revoltado que viveu abusos num orfanato. Para salvá-lo de Cable, um soldado que viaja do futuro para matá-lo, Wade reúne a X-Force, um grupo improvável de mercenários.",
+    "poster": "posters/deadpool-2.jpg"
+  },
+  {
+    "titulo": "Shang-Chi e a Lenda dos Dez Anéis",
+    "ano": 2021,
+    "nota": 8,
+    "data": "2026-12-05",
+    "genero": "Marvel",
+    "opiniao": "",
+    "sinopse": "Shang-Chi vive escondido em São Francisco sob o nome de Shaun até ser atacado pela organização Dez Anéis, comandada por seu pai, Wenwu. Forçado a encarar o passado que deixou para trás, ele parte com a amiga Katy e a irmã Xialing rumo à vila mística de Ta Lo.",
+    "poster": "posters/shang-chi.jpg"
+  },
+  {
+    "titulo": "Deadpool & Wolverine",
+    "ano": 2024,
+    "nota": 10,
+    "data": "2026-12-09",
+    "genero": "Marvel",
+    "opiniao": "",
+    "sinopse": "Aposentado da vida de mercenário, Wade Wilson é capturado pela Autoridade de Variância Temporal e descobre que seu universo está se deteriorando desde a morte de Wolverine. Para salvá-lo, ele recruta uma variante relutante de Logan e os dois acabam presos no Vazio, onde precisam unir forças.",
+    "poster": "posters/deadpool-e-wolverine.jpg"
+  },
+  {
+    "titulo": "Thunderbolts*",
+    "ano": 2025,
+    "nota": 8.5,
+    "data": "2026-12-13",
+    "genero": "Marvel",
+    "opiniao": "",
+    "sinopse": "Yelena Belova, John Walker, Ava Starr e outros anti-heróis são enviados pela diretora da CIA, Valentina Allegra de Fontaine, numa missão que na verdade é uma armadilha para eliminá-los. Obrigados a trabalhar juntos para escapar, eles encontram Bob e acabam enfrentando Valentina e uma ameaça muito maior.",
+    "poster": "posters/thunderbolts.jpg"
+  },
+  {
+    "titulo": "Vingadores: Doutor Destino",
+    "ano": 2026,
+    "nota": 7.5,
+    "data": "2026-12-16",
+    "genero": "Marvel",
+    "opiniao": "",
+    "sinopse": "Depois que o Doutor Destino desencadeia o colapso do multiverso, os Vingadores, o Quarteto Fantástico e os X-Men de três universos sobreviventes se unem numa tentativa de salvar seus respectivos mundos.",
+    "poster": "posters/vingadores-doomsday.jpg"
   },
 ];
