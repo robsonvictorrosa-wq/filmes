@@ -564,7 +564,7 @@ const FILMES = [
     "nota": 7.5,
     "data": "2026-12-16",
     "genero": "Marvel",
-    "opiniao": "",
+    "opiniao": "Atores incríveis, efeitos incríveis, boas cenas, vilão passa muito imponência, mas o roteiro foi ruim e algumas partes foram aceleradas. Mas assim, tem muitas pontas soltas que podem ser ajustadas no segundo filme. Outra coisa que me incomodou: todas as cenas boas de luta estavam no trailer.",
     "sinopse": "Depois que o Doutor Destino desencadeia o colapso do multiverso, os Vingadores, o Quarteto Fantástico e os X-Men de três universos sobreviventes se unem numa tentativa de salvar seus respectivos mundos.",
     "poster": "posters/vingadores-doomsday.jpg"
   },
